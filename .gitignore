@@ -1,0 +1,34 @@
+﻿# Environments & Secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local Databases & Runtime Logs
+*.db
+*.sqlite
+*.sqlite3
+logs/
+*.log
+
+# Keep tracked eval benchmarks, ignore scratch runs
+evals/results/*
+!evals/results/.gitkeep
+!evals/results/baseline_v1.json
+!evals/results/improved_v2.json
+!evals/results/comparison.md
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+﻿[project]
+name = "agentic-mcp-eval"
+version = "0.1.0"
+description = "Production-style agentic AI service with custom MCP server and automated evaluation harness"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
